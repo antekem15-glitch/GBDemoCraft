@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Cotswold and Severn Thermal mark">
+  <rect width="64" height="64" fill="#1E293B"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#047857" stroke-width="3"/>
+  <path d="M16 20h14v5H21v14h9v5H16V20z" fill="#F8FAFC"/>
+  <path d="M35 20h13v5h-8v4h8v15H35v-5h8v-5h-8V20z" fill="#C2410C"/>
+</svg>

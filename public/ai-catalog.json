@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "status": "demo",
+  "organization": {
+    "name": "Cotswold & Severn Thermal Ltd [DEMO]",
+    "jurisdiction": "GB-ENG",
+    "language": "en-GB",
+    "service_area": [
+      "Gloucestershire",
+      "Oxfordshire",
+      "Warwickshire",
+      "Worcestershire",
+      "Wiltshire"
+    ],
+    "phone_general": "+44 1242 555 014",
+    "phone_emergency": "+44 1242 555 019",
+    "email": "surveys@cotswoldthermal-demo.co.uk",
+    "demo_notice": "All company identifiers, metrics, reviews, and staff entries on this website are fictional demonstration placeholders."
+  },
+  "resources": [
+    {
+      "path": "/",
+      "title": "Home: Air Source Heat Pumps & £7,500 BUS Check (England) [DEMO]",
+      "category": "landing",
+      "capabilities": ["postcode-check", "heat-loss-estimator", "lead-capture"]
+    },
+    {
+      "path": "/systems",
+      "title": "Heat Pump, Solar PV & Hydronic Engineering Systems [DEMO]",
+      "category": "services"
+    },
+    {
+      "path": "/projects",
+      "title": "England Before & After Retrofit Case Studies [DEMO]",
+      "category": "portfolio"
+    },
+    {
+      "path": "/team",
+      "title": "In-House MCS, Gas Safe & NICEIC Engineering Team [DEMO]",
+      "category": "team"
+    },
+    {
+      "path": "/grants",
+      "title": "Boiler Upgrade Scheme (£7,500 BUS) & 0% VAT Guide [DEMO]",
+      "category": "grants"
+    },
+    {
+      "path": "/contact",
+      "title": "Book Heat Loss Survey & 24/7 Emergency Breakdown [DEMO]",
+      "category": "contact"
+    },
+    {
+      "path": "/company-information",
+      "title": "Company Information & Statutory Terms (Companies Act 2006)",
+      "category": "compliance"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy & Cookie Policy (UK GDPR, DPA 2018 & PECR)",
+      "category": "compliance"
+    },
+    {
+      "path": "/accessibility",
+      "title": "Accessibility Statement (WCAG 2.2 Level AA & Equality Act 2010)",
+      "category": "compliance"
+    }
+  ]
+}
